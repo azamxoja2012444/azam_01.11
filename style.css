@@ -1,0 +1,32 @@
+.as{
+background-color: rgb(34, 4, 110);
+}
+.ad{
+width: 330px;
+}
+.ae{
+width: 700px;
+}
+.ah{
+width: 264px;
+
+}
+h1{
+text-align: center;
+color: rgb(121, 121, 21);
+}
+p{
+text-align: center;
+color: beige;
+}
+table{
+    width: 700px;
+    height: 100px;
+border: 3px solid red ;
+}
+th{
+    border: 3px  solid red;
+}
+td{
+    border: 3px  solid  red;
+}
